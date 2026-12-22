@@ -15,7 +15,7 @@
         "laravel-mix": "^6.0.41",
         "postcss": "^8.4.13",
         "resolve-url-loader": "^5.0.0",
-        "sass": "^1.32.8",
+        "sass": "^2.2.0",
         "sass-loader": "17.*",
         "form-backend-validation": "^2.3.3",
         "vue-loader": "^17.2.2"
